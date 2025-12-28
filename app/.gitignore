@@ -1,1 +1,22 @@
-/build
+# Remember: do NOT commit local machine config
+local.properties
+
+# Gradle / build output
+.gradle/
+build/
+app/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Native build folders
+.externalNativeBuild/
+.cxx/
+
+# Screenshots / captures
+captures/
+
+# Keystore files (never push)
+*.jks
+*.keystore
