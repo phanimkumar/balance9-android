@@ -22,15 +22,28 @@ keystore.properties
 git rm --cached release-key.jks
 git rm --cached Balance9.app/release/app-release.aab
 # Android Studio / IntelliJ
-.idea/
-*.iml
+
 
 # Keystore (NEVER commit)
-*.jks
+
 *.keystore
 release-key.jks
 
 # Build outputs
-*.aab
+
 /app/release/
 **/release/
+# Android Studio / IntelliJ
+
+
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+
+# Build outputs
+
+
+
+# Signing keys (critical)
+
+# Local config
