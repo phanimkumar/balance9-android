@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/screen_dark_bg"
+
+
+    >
+
+    <!-- HEADER -->
+    <TextView
+        android:id="@+id/tvGoal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/goal_text"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#EAF2FF"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"
+        android:layout_marginTop="6dp" />
+
+    <!-- GAME GRID -->
+    <!-- BOARD FRAME -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp"
+        android:background="@drawable/board_glass_frame">
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:rowCount="3"
+            android:columnCount="3"
+            android:padding="10dp">
+
+            <Button style="@style/TileButton" android:id="@+id/b00"/>
+            <Button style="@style/TileButton" android:id="@+id/b01"/>
+            <Button style="@style/TileButton" android:id="@+id/b02"/>
+
+            <Button style="@style/TileButton" android:id="@+id/b10"/>
+            <Button style="@style/TileButton" android:id="@+id/b11"/>
+            <Button style="@style/TileButton" android:id="@+id/b12"/>
+
+            <Button style="@style/TileButton" android:id="@+id/b20"/>
+            <Button style="@style/TileButton" android:id="@+id/b21"/>
+            <Button style="@style/TileButton" android:id="@+id/b22"/>
+
+        </GridLayout>
+
+    </FrameLayout>
+
+    <!-- DIAMOND CONTROLS -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:layout_marginTop="16dp">
+
+        <!-- TOP -->
+        <Button
+            android:id="@+id/btnExample"
+            style="@style/DiamondButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_centerHorizontal="true"
+            android:text="@string/btn_example"
+            android:textStyle="bold"/>
+
+        <!-- LEFT -->
+        <Button
+            android:id="@+id/btnHelp"
+            style="@style/DiamondButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:text="@string/btn_help" />
+
+        <!-- RIGHT -->
+        <Button
+            android:id="@+id/btnSolve"
+            style="@style/DiamondButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:text="@string/btn_solution" />
+
+        <!-- BOTTOM -->
+        <Button
+            android:id="@+id/btnReset"
+            style="@style/DiamondButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:layout_centerHorizontal="true"
+            android:layout_alignParentBottom="true"
+            android:text="@string/btn_reset" />
+
+    </RelativeLayout>
+
+</LinearLayout>

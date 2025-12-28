@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Balance9</string>
+    <string name="goal_text">Make all tiles GREY</string>
+    <string name="btn_example">EXAMPLE ▶</string>
+    <string name="btn_help">HOW TO PLAY</string>
+    <string name="btn_solution">SOLUTION</string>
+    <string name="btn_reset">RESET</string>
+
+</resources>
